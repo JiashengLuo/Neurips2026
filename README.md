@@ -1,0 +1,2 @@
+# Neurips2026
+Gradient-Coupled KV Drift: A Hidden-State-Aware Importance Correction for Off-Policy Agentic RL
